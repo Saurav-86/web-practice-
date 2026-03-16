@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Log – Entries</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <a href="#">
+          <img src="./book.png" alt="LL" />
+        </a>
+        <h3>Learning Log</h3>
+      </div>
+      <div class="usersession">
+        <h3>Username</h3>
+        <a href="#" class="logout">Logout</a>
+      </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <ul>
+        <li><a href="topics.html">&lt; Back (Topic)</a></li>
+        <li><p>Entries List</p></li>
+        <li><a href="add_entry.html" class="action-btn">+ Add Entry</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="content">
+      <!-- Search Bar -->
+      <div class="search-bar">
+        <label for="entrySearch">Entry:</label>
+        <div class="search-input-wrap">
+          <input type="text" id="entrySearch" placeholder="search" />
+        </div>
+        <button type="button" class="btn">Search</button>
+      </div>
+
+      <!-- Topic heading -->
+      <h3 class="section-title">Topic Name</h3>
+
+      <!-- Entry Cards Grid -->
+      <div class="entry-grid">
+
+        <!-- Entry Card 1 -->
+        <div class="entry-card">
+          <div class="entry-card-top">
+            <div class="entry-info">
+              <strong>Entry Title</strong>
+              <span class="entry-date">Date: 2026/12/12</span>
+              <p class="entry-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              <a href="https://www.google.com" class="entry-link">Link: www.google.com</a>
+            </div>
+            <div class="entry-photo">Photo</div>
+          </div>
+          <div class="item-actions">
+            <a href="add_entry.html" class="btn">Edit</a>
+            <a href="#" class="btn btn-delete">Delete</a>
+          </div>
+        </div>
+
+        <!-- Entry Card 2 -->
+        <div class="entry-card">
+          <div class="entry-card-top">
+            <div class="entry-info">
+              <strong>Entry Title</strong>
+              <span class="entry-date">Date: 2026/12/12</span>
+              <p class="entry-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              <a href="https://www.google.com" class="entry-link">Link: www.google.com</a>
+            </div>
+            <div class="entry-photo">Photo</div>
+          </div>
+          <div class="item-actions">
+            <a href="add_entry.html" class="btn">Edit</a>
+            <a href="#" class="btn btn-delete">Delete</a>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <h3>© Learning Logs</h3>
+    </footer>
+
+  </div>
+</body>
+</html>

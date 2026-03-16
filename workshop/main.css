@@ -1,0 +1,447 @@
+/* ===== CSS Variables ===== */
+:root {
+  --color-bg-header: #f4f4f4;
+  --color-border-light: #ddd;
+  --color-border-dark: #000;
+  --color-navbar-bg: #222;
+  --color-footer-bg: #111;
+  --color-text-dark: #333;
+  --color-text-light: #fff;
+  --color-button-border: #333;
+  --color-button-hover-bg: #333;
+  --color-button-delete: rgba(255, 0, 0);
+}
+
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Page Layout ===== */
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 40px;
+  background-color: var(--color-bg-header);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo a {
+  text-decoration: none;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.logo h3 {
+  display: inline-block;
+  font-weight: 100;
+}
+
+.usersession {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.usersession h3 {
+  font-weight: 100;
+}
+
+.logout {
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--color-button-border);
+  color: var(--color-text-dark);
+}
+
+.logout:hover {
+  background-color: var(--color-button-hover-bg);
+  color: var(--color-text-light);
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: var(--color-navbar-bg);
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 40px;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  opacity: 0.7;
+}
+
+.navbar p {
+  color: var(--color-text-light);
+}
+
+/* Action button in navbar (e.g. +Add Topic) */
+.action-btn {
+  padding: 5px 12px;
+  border: 1px solid var(--color-text-light);
+  border-radius: 6px;
+}
+
+/* ===== Main Content ===== */
+.content {
+  flex: 1;
+  padding: 16px 40px;
+  max-width: 100%;
+  overflow-y: auto;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background-color: var(--color-footer-bg);
+  color: var(--color-text-light);
+  text-align: center;
+  padding: 5px;
+}
+
+/* ===== Shared Buttons ===== */
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 5px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--color-button-border);
+  color: var(--color-text-dark);
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn:hover {
+  background-color: var(--color-button-hover-bg);
+  color: var(--color-text-light);
+}
+
+.btn-delete {
+  border-color: var(--color-button-delete);
+  color: var(--color-button-delete);
+}
+
+.btn-delete:hover {
+  background-color: var(--color-button-delete);
+  color: var(--color-text-light);
+}
+
+/* ===== Search Bar ===== */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.search-bar label {
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.search-input-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border-light);
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: #fff;
+  gap: 6px;
+}
+
+.search-input-wrap input {
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+/* ===== Topic / Entry Item List ===== */
+.item-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.item-row span {
+  font-size: 0.95rem;
+  color: var(--color-text-dark);
+}
+
+.item-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ===== Section Title (above entry list/form) ===== */
+.section-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--color-text-dark);
+  margin-bottom: 12px;
+}
+
+/* ===== Entry Cards Grid ===== */
+.entry-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.entry-card {
+  flex: 1 1 280px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 8px;
+  padding: 14px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.entry-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.entry-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.entry-info strong {
+  font-size: 0.95rem;
+}
+
+.entry-date {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.entry-desc {
+  font-size: 0.82rem;
+  color: var(--color-text-dark);
+  line-height: 1.4;
+}
+
+.entry-link {
+  font-size: 0.82rem;
+  color: #0066cc;
+}
+
+.entry-photo {
+  width: 70px;
+  height: 70px;
+  min-width: 70px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: #aaa;
+  background: #eee;
+}
+
+/* ===== Forms (Add Topic / Add Entry) ===== */
+.form-card {
+  max-width: 520px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 8px;
+  padding: 24px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 8px 10px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  color: var(--color-text-dark);
+  background: #fff;
+  width: 100%;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--color-border-dark);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* ===== Home Page ===== */
+.home-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-top: 10px;
+}
+
+.welcome-banner {
+  background-color: var(--color-navbar-bg);
+  color: var(--color-text-light);
+  border-radius: 10px;
+  padding: 28px 32px;
+}
+
+.welcome-banner h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.welcome-banner p {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  line-height: 1.5;
+}
+
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.quick-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid var(--color-border-light);
+  border-radius: 8px;
+  background: #fafafa;
+  text-decoration: none;
+  color: var(--color-text-dark);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.quick-card:hover {
+  border-color: var(--color-border-dark);
+  background: #f0f0f0;
+}
+
+.quick-icon {
+  font-size: 1.8rem;
+  min-width: 40px;
+  text-align: center;
+}
+
+.quick-card h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.quick-card p {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+/* ===== Responsive: Mobile (≤ 700px) ===== */
+@media (max-width: 700px) {
+  .logo h3 {
+    display: none;
+  }
+
+  .header {
+    padding: 4px 16px;
+  }
+
+  .navbar ul {
+    padding: 5px 16px;
+  }
+
+  .content {
+    padding: 12px 16px;
+  }
+
+  .entry-grid {
+    flex-direction: column;
+  }
+
+  .entry-card {
+    flex: 1 1 100%;
+  }
+
+  .form-card {
+    max-width: 100%;
+  }
+
+  .quick-links {
+    grid-template-columns: 1fr;
+  }
+
+  .item-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
